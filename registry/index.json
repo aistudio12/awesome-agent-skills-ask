@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-03-09T00:00:00Z",
+  "updated_at": "2026-11-29T15:28:11Z",
   "skills": [
     {
       "name": "pdf",
@@ -331,6 +331,182 @@
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install ComposioHQ/awesome-claude-skills/image-enhancer"
+    },
+    {
+      "name": "facebook-ad-creative-research",
+      "source": "aistudio12",
+      "url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/facebook-ad-creative-research",
+      "description": "Research supported public Facebook Ad Library records with SocialMediaScraper to compare ad messages, creative themes and available transcripts. Free MIT instructions; data API requires customer authorization and prepaid balance.",
+      "category": "business",
+      "tags": ["social-media", "research", "facebook"],
+      "stars": 0,
+      "featured": false,
+      "install_cmd": "ask install aistudio12/socialmediascraper-skills/skills/facebook-ad-creative-research"
+    },
+    {
+      "name": "instagram-reels-audit",
+      "source": "aistudio12",
+      "url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/instagram-reels-audit",
+      "description": "Audit a bounded sample of Instagram Reels using SocialMediaScraper to compare formats, topics and visible engagement with source links. Free MIT instructions; data API requires customer authorization and prepaid balance.",
+      "category": "media",
+      "tags": ["social-media", "research", "instagram"],
+      "stars": 0,
+      "featured": false,
+      "install_cmd": "ask install aistudio12/socialmediascraper-skills/skills/instagram-reels-audit"
+    },
+    {
+      "name": "linkedin-company-research",
+      "source": "aistudio12",
+      "url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/linkedin-company-research",
+      "description": "Research public LinkedIn company information, posts and advertised jobs with SocialMediaScraper to prepare a sourced business-research brief. Free MIT instructions; data API requires customer authorization and prepaid balance.",
+      "category": "business",
+      "tags": ["social-media", "research", "linkedin"],
+      "stars": 0,
+      "featured": false,
+      "install_cmd": "ask install aistudio12/socialmediascraper-skills/skills/linkedin-company-research"
+    },
+    {
+      "name": "pinterest-board-research",
+      "source": "aistudio12",
+      "url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/pinterest-board-research",
+      "description": "Use SocialMediaScraper public Pinterest search, board and pin metadata to research content themes and organize a source-linked inspiration brief. Free MIT instructions; data API requires customer authorization and prepaid balance.",
+      "category": "business",
+      "tags": ["social-media", "research", "pinterest"],
+      "stars": 0,
+      "featured": false,
+      "install_cmd": "ask install aistudio12/socialmediascraper-skills/skills/pinterest-board-research"
+    },
+    {
+      "name": "reddit-product-feedback",
+      "source": "aistudio12",
+      "url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/reddit-product-feedback",
+      "description": "Analyze relevant public Reddit discussions with SocialMediaScraper to identify product questions, objections and feature requests with cited examples. Free MIT instructions; data API requires customer authorization and prepaid balance.",
+      "category": "business",
+      "tags": ["social-media", "research", "reddit"],
+      "stars": 0,
+      "featured": false,
+      "install_cmd": "ask install aistudio12/socialmediascraper-skills/skills/reddit-product-feedback"
+    },
+    {
+      "name": "social-content-change-report",
+      "source": "aistudio12",
+      "url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/social-content-change-report",
+      "description": "Compare an authorized saved baseline with a new bounded SocialMediaScraper public-content sample to report observed additions and metric changes. Free MIT instructions; data API requires customer authorization and prepaid balance.",
+      "category": "business",
+      "tags": ["social-media", "research", "social"],
+      "stars": 0,
+      "featured": false,
+      "install_cmd": "ask install aistudio12/socialmediascraper-skills/skills/social-content-change-report"
+    },
+    {
+      "name": "social-media-competitor-research",
+      "source": "aistudio12",
+      "url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/social-media-competitor-research",
+      "description": "Research competitors’ public social profiles, posts and videos with SocialMediaScraper and create a source-backed content strategy comparison. Free MIT instructions; data API requires customer authorization and prepaid balance.",
+      "category": "business",
+      "tags": ["social-media", "research", "social"],
+      "stars": 0,
+      "featured": false,
+      "install_cmd": "ask install aistudio12/socialmediascraper-skills/skills/social-media-competitor-research"
+    },
+    {
+      "name": "social-media-creator-discovery",
+      "source": "aistudio12",
+      "url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/social-media-creator-discovery",
+      "description": "Find and compare relevant creators using SocialMediaScraper public profile/search/post APIs, with sourced shortlists and clear selection criteria. Free MIT instructions; data API requires customer authorization and prepaid balance.",
+      "category": "business",
+      "tags": ["social-media", "research", "social"],
+      "stars": 0,
+      "featured": false,
+      "install_cmd": "ask install aistudio12/socialmediascraper-skills/skills/social-media-creator-discovery"
+    },
+    {
+      "name": "social-media-transcript-research",
+      "source": "aistudio12",
+      "url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/social-media-transcript-research",
+      "description": "Retrieve available public video transcripts with SocialMediaScraper for source-backed summaries, video research and retrieval-augmented generation. Free MIT instructions; data API requires customer authorization and prepaid balance.",
+      "category": "media",
+      "tags": ["social-media", "research", "social"],
+      "stars": 0,
+      "featured": false,
+      "install_cmd": "ask install aistudio12/socialmediascraper-skills/skills/social-media-transcript-research"
+    },
+    {
+      "name": "socialmediascraper-api",
+      "source": "aistudio12",
+      "url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/socialmediascraper-api",
+      "description": "Retrieve public social media profiles, posts, comments and video transcripts through SocialMediaScraper MCP or the REST API for creator discovery, competitor research, social listening an... Free MIT instructions; data API requires customer authorization and prepaid balance.",
+      "category": "business",
+      "tags": ["social-media", "research", "socialmediascraper"],
+      "stars": 0,
+      "featured": false,
+      "install_cmd": "ask install aistudio12/socialmediascraper-skills/skills/socialmediascraper-api"
+    },
+    {
+      "name": "threads-topic-research",
+      "source": "aistudio12",
+      "url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/threads-topic-research",
+      "description": "Research public Threads discussions using SocialMediaScraper search, profiles/posts and exact post details, with sourced themes and coverage limits. Free MIT instructions; data API requires customer authorization and prepaid balance.",
+      "category": "business",
+      "tags": ["social-media", "research", "threads"],
+      "stars": 0,
+      "featured": false,
+      "install_cmd": "ask install aistudio12/socialmediascraper-skills/skills/threads-topic-research"
+    },
+    {
+      "name": "tiktok-creator-shortlist",
+      "source": "aistudio12",
+      "url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/tiktok-creator-shortlist",
+      "description": "Find relevant TikTok creators with SocialMediaScraper public search, profiles and video evidence; produce a sourced shortlist for human review. Free MIT instructions; data API requires customer authorization and prepaid balance.",
+      "category": "business",
+      "tags": ["social-media", "research", "tiktok"],
+      "stars": 0,
+      "featured": false,
+      "install_cmd": "ask install aistudio12/socialmediascraper-skills/skills/tiktok-creator-shortlist"
+    },
+    {
+      "name": "tiktok-shop-product-research",
+      "source": "aistudio12",
+      "url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/tiktok-shop-product-research",
+      "description": "Compare supported TikTok Shop product listings and public review samples through SocialMediaScraper for product and merchandising research. Free MIT instructions; data API requires customer authorization and prepaid balance.",
+      "category": "business",
+      "tags": ["social-media", "research", "tiktok"],
+      "stars": 0,
+      "featured": false,
+      "install_cmd": "ask install aistudio12/socialmediascraper-skills/skills/tiktok-shop-product-research"
+    },
+    {
+      "name": "x-brand-conversation-research",
+      "source": "aistudio12",
+      "url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/x-brand-conversation-research",
+      "description": "Use SocialMediaScraper X/Twitter public search and post/profile data to create an evidence-backed topic or brand conversation brief. Free MIT instructions; data API requires customer authorization and prepaid balance.",
+      "category": "business",
+      "tags": ["social-media", "research", "x"],
+      "stars": 0,
+      "featured": false,
+      "install_cmd": "ask install aistudio12/socialmediascraper-skills/skills/x-brand-conversation-research"
+    },
+    {
+      "name": "youtube-sponsor-research",
+      "source": "aistudio12",
+      "url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/youtube-sponsor-research",
+      "description": "Research sponsorship evidence returned by SocialMediaScraper YouTube video sponsor and metadata operations for a sourced partnership-research list. Free MIT instructions; data API requires customer authorization and prepaid balance.",
+      "category": "media",
+      "tags": ["social-media", "research", "youtube"],
+      "stars": 0,
+      "featured": false,
+      "install_cmd": "ask install aistudio12/socialmediascraper-skills/skills/youtube-sponsor-research"
+    },
+    {
+      "name": "youtube-video-evidence-brief",
+      "source": "aistudio12",
+      "url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/youtube-video-evidence-brief",
+      "description": "Use SocialMediaScraper YouTube search, metadata and available transcripts to create a source-backed research brief for a specific question. Free MIT instructions; data API requires customer authorization and prepaid balance.",
+      "category": "media",
+      "tags": ["social-media", "research", "youtube"],
+      "stars": 0,
+      "featured": false,
+      "install_cmd": "ask install aistudio12/socialmediascraper-skills/skills/youtube-video-evidence-brief"
     }
   ]
 }
