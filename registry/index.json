@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-29T15:28:11Z",
+  "updated_at": "2026-11-29T16:25:07Z",
   "skills": [
     {
       "name": "pdf",
@@ -397,6 +397,17 @@
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install aistudio12/socialmediascraper-skills/skills/social-content-change-report"
+    },
+    {
+      "name": "social-media-comment-research",
+      "source": "aistudio12",
+      "url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/social-media-comment-research",
+      "description": "Analyze supported public social media comments with SocialMediaScraper for recurring questions, objections, customer feedback and source-backed social listening. Free MIT instructions; data API requires customer authorization and prepaid balance.",
+      "category": "business",
+      "tags": ["social-media", "research", "comments"],
+      "stars": 0,
+      "featured": false,
+      "install_cmd": "ask install aistudio12/socialmediascraper-skills/skills/social-media-comment-research"
     },
     {
       "name": "social-media-competitor-research",
