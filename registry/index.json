@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-29T16:25:07Z",
+  "updated_at": "2026-11-30T17:08:38Z",
   "skills": [
     {
       "name": "pdf",
@@ -518,6 +518,51 @@
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install aistudio12/socialmediascraper-skills/skills/youtube-video-evidence-brief"
+    },
+    {
+      "name": "social-media-campaign-report",
+      "source": "aistudio12",
+      "url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/social-media-campaign-report",
+      "description": "Build a source-backed report for a defined social media campaign using SocialMediaScraper, comparing an authorized cohort of campaign posts and clearly separating platform metrics, missing coverage and attribution limits. Free MIT instructions; data API requires customer authorization and prepaid balance.",
+      "category": "business",
+      "tags": [
+        "social-media",
+        "research",
+        "campaign-report"
+      ],
+      "stars": 0,
+      "featured": false,
+      "install_cmd": "ask install aistudio12/socialmediascraper-skills/skills/social-media-campaign-report"
+    },
+    {
+      "name": "social-media-content-brief",
+      "source": "aistudio12",
+      "url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/social-media-content-brief",
+      "description": "Turn a bounded sample of public social posts and audience questions into original content briefs with SocialMediaScraper, linking each proposed angle to evidence and distinguishing content gaps from unmeasured market demand. Free MIT instructions; data API requires customer authorization and prepaid balance.",
+      "category": "media",
+      "tags": [
+        "social-media",
+        "research",
+        "content-brief"
+      ],
+      "stars": 0,
+      "featured": false,
+      "install_cmd": "ask install aistudio12/socialmediascraper-skills/skills/social-media-content-brief"
+    },
+    {
+      "name": "social-media-faq-research",
+      "source": "aistudio12",
+      "url": "https://github.com/aistudio12/socialmediascraper-skills/tree/main/skills/social-media-faq-research",
+      "description": "Research recurring customer questions in supported public social comments with SocialMediaScraper and draft a cited FAQ backlog, separating audience evidence from answers that require verified first-party product or policy sources. Free MIT instructions; data API requires customer authorization and prepaid balance.",
+      "category": "business",
+      "tags": [
+        "social-media",
+        "research",
+        "faq-research"
+      ],
+      "stars": 0,
+      "featured": false,
+      "install_cmd": "ask install aistudio12/socialmediascraper-skills/skills/social-media-faq-research"
     }
   ]
 }
